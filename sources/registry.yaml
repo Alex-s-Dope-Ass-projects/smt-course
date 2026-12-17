@@ -1,0 +1,19 @@
+# sources/registry.yaml
+# Owner: CITA. One entry per source. Keys match the node front matter `sources[].key`.
+#
+# Entry fields:
+#   key:          kebab-case, unique (e.g. ipc-7525, lee-2002)
+#   type:         standard | textbook | paper | app-note | datasheet | handbook | web
+#   title:        full title
+#   authors:      list, or the issuing body for standards
+#   edition:      edition or revision letter; "unknown" until verified
+#   year:         publication year
+#   publisher:    publisher or standards body
+#   identifier:   ISBN | DOI | designation | URL
+#   access:       free | owned | buy | candidate
+#   grade:        A | B | C
+#   verified_by:  CITA
+#   verified_on:  YYYY-MM-DD
+#   notes:        at most one sentence; never quote standard text
+
+sources: []
